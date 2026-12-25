@@ -1,0 +1,28 @@
+{
+  "name": "midnight-carrom",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "build": "node tools/build.mjs",
+    "dev": "node tools/build.mjs --serve",
+    "zip": "node tools/build.mjs --zip",
+    "test:play": "node tools/build.mjs --dev && python tests/browser/flows.py && python tests/browser/inputs.py && python tests/browser/robot.py"
+  },
+  "dependencies": {
+    "@fontsource-variable/anek-bangla": "^5.3.1",
+    "@fontsource/shrikhand": "^5.3.1",
+    "peerjs": "^1.5.5",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/three": "^0.188.0",
+    "esbuild": "^0.28.2",
+    "peer": "^1.0.2",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  }
+}

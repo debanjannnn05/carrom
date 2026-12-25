@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Midnight Carrom</title>
+<meta name="claude:search" content="Midnight Carrom is a playable 3D carrom game with roguelike upgrades. The player flicks a striker on a lamp-lit wooden board, sinks coins to beat a target score, then buys charms drawn as vintage matchbox labels. It has boss boards, a daily board and unlocks, and works with touch, mouse or keyboard. Also known as carrom roguelike, disc pool game, or Balatro-style carrom.">
+<meta name="description" content="Flick, sink, multiply. A carrom roguelike set in a neighbourhood club after midnight.">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#0c0a0d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23f6b90f'/%3E%3Ccircle cx='16' cy='16' r='11' fill='%2321409a'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23e2368f'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app" data-layout="wide">
+  <canvas id="board" aria-label="Carrom board" tabindex="0"></canvas>
+  <section id="hud" hidden>
+    <div class="a">
+      <div class="where"><b class="act"></b><span class="pips"></span></div>
+      <div class="nums"><span class="score">0</span> <span class="of"></span></div>
+      <div class="match" role="progressbar" aria-label="Score towards the target"><i class="stick"></i><i class="burn"></i><i class="head"></i><svg class="flame" viewBox="0 0 40 60" aria-hidden="true"><path class="f1" d="M20 58C6 58 4 44 9 34C12 28 14 24 13 15C22 19 24 26 24 30C27 27 28 23 27 19C36 28 38 40 34 49C31 55 27 58 20 58Z"/><path class="f2" d="M20 57C12 57 11 48 14 42C16 38 19 36 19 30C25 35 29 42 28 48C27 54 24 57 20 57Z"/></svg></div>
+      <div class="calc" aria-hidden="true"><span class="pts">0</span><i>×</i><span class="mult">1</span></div>
+      <div class="streak"></div>
+      <div class="rule"></div>
+    </div>
+    <div class="b">
+      <div class="slide" aria-hidden="true"><i></i></div>
+      <div class="meta"><div class="shots" aria-label="Shots left"></div><div class="purse"><i class="anna"></i><span></span></div></div>
+      <div class="shelf"><div class="charms"></div><div class="powders"></div></div>
+    </div>
+    <button class="menu" aria-label="Pause"><i></i><i></i></button>
+  </section>
+  <section id="duel" hidden>
+    <div class="a"><div class="seat"></div><p class="say" role="status"></p></div>
+    <div class="b"><div class="slide" aria-hidden="true"><i></i></div><div class="seat"></div></div>
+    <button class="menu" aria-label="Pause"><i></i><i></i></button>
+  </section>
+  <div id="pops" aria-hidden="true"></div>
+  <div id="tip" role="status"></div>
+  <div id="sheets"></div>
+  <div id="load"><p class="logo"><span>Midnight</span><span>Carrom</span></p><div class="bar"><i></i></div><p class="msg">Lighting the lamp</p></div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
