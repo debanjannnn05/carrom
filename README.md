@@ -4,6 +4,8 @@ A 3D carrom game for the browser, on computer and phone.
 
 ![Midnight Carrom](store/itch-cover.png)
 
+**Play Live :**(https://whenwillitwork.itch.io/midnight-carrom)
+
 ## Ways to play
 - **Alone:** 12 boards a night. Sink coins to reach the target, buy charms, and beat a boss on every third board. There is also a daily board.
 - **Two players, same screen:** the board turns round after each turn.
